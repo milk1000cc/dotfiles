@@ -5,7 +5,7 @@
 /.bundle/cache/
 
 /emacs/history
-/emacs/recentf
+/emacs/recentf*
 /emacs/tramp
 /emacs/custom.el
 /emacs/straight/*
