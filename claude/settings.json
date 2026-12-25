@@ -7,7 +7,16 @@
   },
   "disableAgentView": true,
   "enabledPlugins": {
-    "swift-lsp@claude-plugins-official": true
+    "swift-lsp@claude-plugins-official": true,
+    "asc@rorkai": true
+  },
+  "extraKnownMarketplaces": {
+    "rorkai": {
+      "source": {
+        "source": "github",
+        "repo": "rorkai/app-store-connect-cli-skills"
+      }
+    }
   },
   "spinnerTipsEnabled": false,
   "promptSuggestionEnabled": false,
