@@ -6,6 +6,9 @@
     ]
   },
   "disableAgentView": true,
+  "enabledPlugins": {
+    "swift-lsp@claude-plugins-official": true
+  },
   "spinnerTipsEnabled": false,
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
