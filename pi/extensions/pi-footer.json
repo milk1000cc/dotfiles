@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "preset": "pi-footer",
+  "lines": [
+    [
+      {
+        "type": "cwd",
+        "options": {
+          "raw": true,
+          "fg": "pi:dim",
+          "cwdDisplayStyle": "full-home"
+        }
+      },
+      {
+        "type": "git-branch",
+        "options": {
+          "icon": " ",
+          "fg": "pi:dim",
+          "hideWhenEmpty": true,
+          "gitBranchDisplayStyle": "round-brackets"
+        }
+      },
+      { "type": "flex-separator" },
+      {
+        "type": "model",
+        "options": {
+          "raw": true,
+          "fg": "pi:dim"
+        }
+      },
+      {
+        "type": "thinking-level",
+        "options": {
+          "icon": " • ",
+          "fg": "pi:dim",
+          "hideWhenEmpty": true
+        }
+      }
+    ]
+  ]
+}

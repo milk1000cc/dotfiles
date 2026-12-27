@@ -43,6 +43,12 @@ link "zsh"
 mkdir -p "$HOME/.claude"
 link "claude/settings.json" "$HOME/.claude"
 
+mkdir -p "$HOME/.pi/agent"
+link "pi/settings.json" "$HOME/.pi/agent"
+link "pi/keybindings.json" "$HOME/.pi/agent"
+link "pi/mcp.json" "$HOME/.pi/agent"
+link "pi/extensions" "$HOME/.pi/agent"
+
 link ".bundle" $HOME
 link ".default-gems" $HOME
 link ".gemrc" $HOME
