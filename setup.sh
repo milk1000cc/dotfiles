@@ -55,3 +55,4 @@ link ".default-gems" $HOME
 link ".gemrc" $HOME
 link ".irbrc" $HOME
 link "rails"
+link ".hammerspoon" $HOME
