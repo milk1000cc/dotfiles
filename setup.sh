@@ -41,14 +41,14 @@ link "tmux"
 link "zsh"
 
 mkdir -p "$HOME/.claude"
-link "claude/settings.json" "$HOME/.claude"
+link ".claude/settings.json" "$HOME/.claude"
 
 mkdir -p "$HOME/.pi/agent"
-link "pi/settings.json" "$HOME/.pi/agent"
-link "pi/keybindings.json" "$HOME/.pi/agent"
-link "pi/mcp.json" "$HOME/.pi/agent"
-link "pi/extensions" "$HOME/.pi/agent"
-link "pi/sandbox.json" "$HOME/.pi/agent"
+link ".pi/agent/settings.json" "$HOME/.pi/agent"
+link ".pi/agent/keybindings.json" "$HOME/.pi/agent"
+link ".pi/agent/mcp.json" "$HOME/.pi/agent"
+link ".pi/agent/extensions" "$HOME/.pi/agent"
+link ".pi/agent/sandbox.json" "$HOME/.pi/agent"
 
 link ".bundle" $HOME
 link ".default-gems" $HOME
