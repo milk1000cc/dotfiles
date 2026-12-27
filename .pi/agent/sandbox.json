@@ -10,6 +10,7 @@
       "~/.config",
       "~/.local",
       "Library",
+      "~/.agents/skills",
       "~/.pi/agent",
       "~/dotfiles/.pi/agent",
       "~/Library/CloudStorage/Dropbox/pi-sessions"
