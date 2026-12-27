@@ -1,0 +1,16 @@
+{
+  "version": "0.24.2",
+  "onboarding": { "completed": true },
+  "features": {
+    "policies": false,
+    "pathAccess": false,
+    "permissionGate": true
+  },
+  "permissionGate": {
+    "requireConfirmation": true,
+    "patterns": [
+      { "pattern": "git commit", "description": "git commit" },
+      { "pattern": "git push", "description": "git push" }
+    ]
+  }
+}

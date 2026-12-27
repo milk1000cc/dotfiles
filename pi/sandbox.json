@@ -1,0 +1,45 @@
+{
+  "enabled": true,
+  "network": {
+    "disabled": true
+  },
+  "filesystem": {
+    "allowRead": [
+      ".",
+      "~/.config",
+      "~/.local",
+      "Library",
+      "/opt/homebrew/Cellar"
+    ],
+    "denyRead": [
+      "/Users",
+      "/home",
+      "~/.ssh",
+      "~/.aws",
+      "~/.gnupg",
+      "~/.config/gh",
+      "~/.npmrc",
+      "~/.netrc",
+      "~/.pi/agent/auth.json",
+      "**/.env",
+      "*.pem",
+      "*.key",
+      "*.p8",
+      "*.p12"
+    ],
+    "denyWrite": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.gnupg",
+      "~/.config/gh",
+      "~/.npmrc",
+      "~/.netrc",
+      "~/.pi/agent/auth.json",
+      "**/.env",
+      "*.pem",
+      "*.key",
+      "*.p8",
+      "*.p12"
+    ]
+  }
+}

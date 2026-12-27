@@ -48,6 +48,7 @@ link "pi/settings.json" "$HOME/.pi/agent"
 link "pi/keybindings.json" "$HOME/.pi/agent"
 link "pi/mcp.json" "$HOME/.pi/agent"
 link "pi/extensions" "$HOME/.pi/agent"
+link "pi/sandbox.json" "$HOME/.pi/agent"
 
 link ".bundle" $HOME
 link ".default-gems" $HOME

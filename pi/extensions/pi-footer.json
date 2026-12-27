@@ -1,6 +1,9 @@
 {
   "version": 1,
   "preset": "pi-footer",
+  "extensionStatusRow": {
+    "hiddenKeys": ["sandbox"]
+  },
   "lines": [
     [
       {

@@ -7,7 +7,9 @@
   "hideThinkingBlock": true,
   "packages": [
     "https://github.com/earendil-works/pi-claude-code",
-    "npm:pi-footer"
+    "npm:pi-footer",
+    "npm:pi-sandbox",
+    "npm:@aliou/pi-guardrails"
   ],
   "enabledModels": [
     "openai-codex/gpt-6.3-astra",
@@ -15,6 +17,7 @@
     "claude-code/claude-opus-5-6"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-footer\",\"scope\":\"user\"}": "0.5.1"
+    "{\"source\":\"npm:pi-footer\",\"scope\":\"user\"}": "0.5.1",
+    "{\"source\":\"npm:@aliou/pi-guardrails\",\"scope\":\"user\"}": "0.24.2"
   }
 }
