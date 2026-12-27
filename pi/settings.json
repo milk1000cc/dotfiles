@@ -3,6 +3,7 @@
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.3-astra",
   "quietStartup": "header",
+  "sessionDir": "~/Dropbox/pi-sessions",
   "tuiMode": "regular",
   "hideThinkingBlock": true,
   "packages": [
