@@ -10,7 +10,8 @@
     "https://github.com/earendil-works/pi-claude-code",
     "npm:pi-footer",
     "npm:pi-sandbox",
-    "npm:pi-assistant-provenance"
+    "npm:pi-assistant-provenance",
+    "npm:@nicknisi/pi-compact-tools"
   ],
   "enabledModels": [
     "openai-codex/gpt-6.3-astra",
