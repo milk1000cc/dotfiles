@@ -4,13 +4,6 @@
     "disabled": true
   },
   "filesystem": {
-    "allowRead": [
-      ".",
-      "~/.config",
-      "~/.local",
-      "Library",
-      "/opt/homebrew/Cellar"
-    ],
     "denyRead": [
       "/Users",
       "/home",
