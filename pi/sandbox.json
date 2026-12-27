@@ -10,6 +10,7 @@
       "~/.local",
       "Library",
       "~/.pi/agent",
+      "~/dotfiles/pi",
       "~/Library/CloudStorage/Dropbox/pi-sessions"
     ],
     "denyRead": [
