@@ -29,6 +29,11 @@
       "*.p8",
       "*.p12"
     ],
+    "allowWrite": [
+      ".",
+      "/tmp",
+      "~/.npm"
+    ],
     "denyWrite": [
       "~/.ssh",
       "~/.aws",
