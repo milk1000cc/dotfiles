@@ -33,6 +33,7 @@ mkdir -p $CONFIG_DIR
 
 link ".zshenv" $HOME
 link "emacs"
+link "ghostty"
 link "git"
 link "mise"
 link "starship.toml"

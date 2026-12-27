@@ -1,0 +1,28 @@
+font-family = Monaco
+font-codepoint-map = U+3000-U+30FF,U+3400-U+9FFF,U+F900-U+FAFF,U+FF00-U+FFEF=Hiragino Maru Gothic ProN
+font-size = 14
+font-thicken = true
+font-thicken-strength = 150
+
+theme = iTerm2 Pastel Dark Background
+bold-color = bright
+background-opacity = 0.9
+
+title = " "
+macos-titlebar-style = native
+macos-titlebar-proxy-icon = hidden
+
+window-width = 230
+window-height = 52
+window-position-x = 10
+window-position-y = 10
+window-padding-x = 4
+window-padding-y = 2
+
+cursor-style-blink = false
+shell-integration-features = no-cursor
+mouse-hide-while-typing = true
+macos-option-as-alt = left
+
+macos-icon = chalkboard
+quit-after-last-window-closed = true
