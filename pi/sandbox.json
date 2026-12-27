@@ -9,7 +9,8 @@
       "~/.config",
       "~/.local",
       "Library",
-      "~/.pi/agent"
+      "~/.pi/agent",
+      "~/Dropbox/pi-sessions"
     ],
     "denyRead": [
       "/Users",
