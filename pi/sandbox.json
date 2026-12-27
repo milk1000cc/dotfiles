@@ -4,6 +4,13 @@
     "disabled": true
   },
   "filesystem": {
+    "allowRead": [
+      ".",
+      "~/.config",
+      "~/.local",
+      "Library",
+      "~/.pi/agent"
+    ],
     "denyRead": [
       "/Users",
       "/home",
