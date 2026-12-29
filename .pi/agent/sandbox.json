@@ -9,6 +9,7 @@
       ".",
       "~/.config",
       "~/.local",
+      "~/.bundle",
       "~/dotfiles",
       "~/.agents/skills",
       "~/.pi/agent",
