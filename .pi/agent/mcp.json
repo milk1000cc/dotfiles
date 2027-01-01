@@ -7,6 +7,15 @@
         "chrome-devtools-mcp@latest",
         "--autoConnect"
       ]
+    },
+    "gsc": {
+      "command": "uvx",
+      "args": ["mcp-search-console"],
+      "env": {
+        "GSC_OAUTH_CLIENT_SECRETS_FILE": "${HOME}/.config/gsc/personal-mode-app.json",
+        "GSC_ALLOW_WRITE": "false",
+        "GSC_ALLOW_DESTRUCTIVE": "false"
+      }
     }
   }
 }
