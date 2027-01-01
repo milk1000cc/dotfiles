@@ -12,9 +12,16 @@
       "command": "uvx",
       "args": ["mcp-search-console"],
       "env": {
-        "GSC_OAUTH_CLIENT_SECRETS_FILE": "${HOME}/.config/gsc/personal-mode-app.json",
+        "GSC_OAUTH_CLIENT_SECRETS_FILE": "${HOME}/.config/gcloud/personal-mode-app.json",
         "GSC_ALLOW_WRITE": "false",
         "GSC_ALLOW_DESTRUCTIVE": "false"
+      }
+    },
+    "analytics": {
+      "command": "uvx",
+      "args": ["analytics-mcp"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${HOME}/.config/gcloud/analytics-mcp/application_default_credentials.json"
       }
     }
   }
