@@ -1,6 +1,9 @@
 {
   "enabled": true,
   "permissionPromptTimeoutSeconds": 0,
+  "network": {
+    "allowLocalBinding": true
+  },
   "filesystem": {
     "allowRead": [
       ".",
